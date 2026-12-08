@@ -1,0 +1,19 @@
+terme,definition
+AIPD,Analyse d'impact relative à la protection des données : étude obligatoire avant tout traitement à risque élevé (art. 35 RGPD) ; requise avant d'utiliser une IA générative sur des données de patients.
+AI Act,Règlement européen 2024/1689 sur l'intelligence artificielle ; application progressive 2025-2027.
+Anonymisation,"Transformation irréversible rendant toute ré-identification impossible (3 critères : individualisation, corrélation, inférence). Quasi irréalisable sur un texte clinique fin."
+BAA,"Business Associate Agreement, contrat santé du droit américain (HIPAA) ; ne vaut pas conformité française."
+CLOUD Act,Loi américaine permettant aux autorités US d'exiger d'un éditeur américain des données même stockées en Europe.
+CNCDP,Commission nationale consultative de déontologie des psychologues ; avis consultatifs ; aucun avis rendu sur l'IA générative à ce jour.
+Déployeur,"Au sens de l'AI Act, tout professionnel utilisant une IA sous sa propre autorité."
+DPA,Data Processing Agreement : contrat de sous-traitance RGPD (art. 28) entre le psychologue (responsable de traitement) et l'éditeur d'IA (sous-traitant).
+Garantie humaine,Principe légal français (art. L. 4001-3 CSP) : information du patient et supervision humaine de tout algorithme en santé.
+Hallucination,"Production par l'IA d'un contenu faux avec un ton assuré : jurisprudence inventée, symptôme jamais rapporté, diagnostic imaginaire."
+HDS,"Certification d'Hébergeur de Données de Santé (art. L. 1111-8 CSP), obligatoire pour toute externalisation de données de santé, y compris leur simple traitement en mémoire."
+Littératie IA,"Obligation de formation posée par l'art. 4 de l'AI Act, applicable depuis février 2025."
+Pseudonymisation,Remplacement des identifiants directs (« Patient X ») ; la donnée reste personnelle et soumise au RGPD.
+Quasi-identifiants,"Détails (âge, métier, commune, dates, configuration familiale) permettant la ré-identification par croisement."
+SecNumCloud,"Visa de sécurité de l'ANSSI, standard le plus élevé de souveraineté cloud."
+Shadow IA,Usage officieux et non déclaré d'outils d'IA grand public sur des données professionnelles.
+Sycophantie algorithmique,"Tendance des modèles, entraînés à satisfaire l'utilisateur, à valider ses propos, y compris des pensées distordues ou dangereuses."
+ZDR,Zero Data Retention : engagement contractuel de non-conservation des données après traitement ; ne s'applique réellement qu'aux appels API « stateless ».

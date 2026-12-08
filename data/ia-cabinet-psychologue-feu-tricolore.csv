@@ -1,0 +1,8 @@
+zone,usage
+rouge,"Copier-coller des données de patient, même « anonymisées » en remplaçant le nom par « Patient X », dans une IA grand public (ChatGPT Free/Plus, Claude Free/Pro/Max, Gemini, Copilot personnel, Le Chat). CNIL, HAS et CNOM sont unanimes."
+rouge,"Laisser une IA produire un diagnostic, une conclusion clinique, ou un écrit signé sans relecture : seul le psychologue est habilité à signer, modifier ou annuler ses écrits (art. 18 du Code)."
+rouge,"Présenter un chatbot comme un substitut thérapeutique, ou masquer à un patient qu'il parle à une machine."
+orange,"L'aide à la rédaction administrative (comptes rendus, courriers, synthèses) si et seulement si : outil professionnel avec contrat de sous-traitance (DPA) et clause de non-entraînement, hébergement certifié HDS, analyse d'impact (AIPD) réalisée, information et consentement spécifique du patient, relecture intégrale avant signature."
+orange,"La transcription de séance, avec consentement documenté et destruction du fichier audio après transcription."
+orange,"Tout usage sur données réellement anonymisées ou fictives (formation, supervision, rédaction générique)."
+vert,"L'IA sur tout ce qui ne contient aucune donnée de patient : site internet, articles de psychoéducation, organisation du cabinet, comptabilité, veille scientifique, modèles de documents vierges."
