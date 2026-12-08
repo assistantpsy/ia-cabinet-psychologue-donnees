@@ -1,3 +1,26 @@
+---
+license: cc-by-4.0
+language:
+- fr
+pretty_name: "IA au cabinet du psychologue : feu tricolore, checklist et glossaire (assistantpsy.fr)"
+tags:
+- psychologie
+- sante-mentale
+- intelligence-artificielle
+- deontologie
+- rgpd
+- ai-act
+size_categories:
+- n<1K
+configs:
+- config_name: feu_tricolore
+  data_files: data/ia-cabinet-psychologue-feu-tricolore.csv
+- config_name: checklist_conformite
+  data_files: data/ia-cabinet-psychologue-checklist-conformite.csv
+- config_name: glossaire
+  data_files: data/ia-psychologue-glossaire.csv
+---
+
 # IA au cabinet du psychologue : feu tricolore, checklist et glossaire
 
 Jeu de données ouvert publié par [assistantpsy.fr](https://assistantpsy.fr), ressource française pour les psychologues libéraux. Il reprend trois parties du livre blanc gratuit « IA et déontologie du psychologue » (25 pages) : [https://assistantpsy.fr/livres-blancs/ia-deontologie-psychologue](https://assistantpsy.fr/livres-blancs/ia-deontologie-psychologue).
